@@ -1,0 +1,164 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400&display=swap');
+@media (min-width: 768px) {
+    .container {
+        width: 500px;
+        padding: 40px;
+    }
+
+    h1 {
+        font-size: 60px;
+    }
+
+    p {
+        font-size: 18px;
+    }
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    width: 90%;
+    padding: 25px;
+    border-radius: 20px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 36px;
+}
+
+p {
+    font-size: 16px;
+}
+body {
+    height: 100vh;
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Poppins', sans-serif;
+    overflow: hidden;
+}
+
+.container {
+    background: rgba(255, 255, 255, 0.25);
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    max-width: 500px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 30px rgba(255, 0, 100, 0.3);
+    animation: aparecer 2s ease;
+}
+
+h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 60px;
+    color: #d6336c;
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 18px;
+    color: #5a2a3c;
+    margin-bottom: 15px;
+}
+
+button {
+    background: #ff4d6d;
+    border: none;
+    color: white;
+    padding: 12px 25px;
+    font-size: 16px;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 15px #ff4d6d;
+}
+
+#mensagem {
+    display: none;
+    margin-top: 20px;
+    font-size: 18px;
+    color: #7a1f3d;
+    animation: aparecer 1.5s ease;
+}
+
+/* Animação */
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Corações flutuando */
+.hearts::before,
+.hearts::after {
+    content: "❤️ 💕 💖 💘 💗";
+    position: absolute;
+    font-size: 30px;
+    animation: subir 10s linear infinite;
+}
+
+.hearts::after {
+    left: 50%;
+    animation-duration: 14s;
+}
+
+@keyframes subir {
+    from {
+        bottom: -10%;
+        opacity: 0;
+    }
+    to {
+        bottom: 110%;
+        opacity: 1;
+    }
+}
+body {
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    background: rgba(255,255,255,0.3);
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 0 20px rgba(255, 0, 100, 0.3);
+}
+
+h1 {
+    color: #b8004c;
+}
+
+.contador {
+    font-size: 60px;
+    color: #ff004c;
+    margin: 20px 0;
+}
+
+.frase {
+    font-size: 18px;
+    color: #6b1a3a;
+}
